@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aminerdene Battsengel — Personal Homepage</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    header h1 {
+      margin: 0 0 0.25rem 0;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 1rem 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      border-top: 1px solid var(--border);
+      padding-top: 0.85rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 0.75rem 0;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2rem;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .contact-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
+    }
+
+    @media (max-width: 520px) {
+      header, section {
+        padding: 1.25rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Aminerdene Battsengel</h1>
+      <p class="subtitle">Computer Science Student · Mongolia → South Korea</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects &amp; Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>
+          International student from Mongolia studying Computer Science in Korea, with a passion for art and creative design as well. Future game developer :).
+        </p>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <ul>
+          <li><strong>B.S. in Computer Science &amp; Engineering</strong> — Sungkyunkwan University (2025–Present)</li>
+          <li><strong>H.S. in Architecture &amp; Fine Art Prep</strong> — MUST High School (2022–2025)</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Projects &amp; Interests</h2>
+        <ul>
+          <li><strong>Project Alpha:</strong> Personal portfolio website.</li>
+          <li><strong>Project Beta:</strong> Classic Tetris game implementation.</li>
+          <li><strong>Project Gamma:</strong> Club activity web platform.</li>
+          <li><strong>Interests:</strong> Coding, painting, exploring new places, and hanging out with loved ones.</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p class="contact-links">
+          Email: <a href="mailto:amkabene@gmail.com">amkabene@gmail.com</a> &nbsp;·&nbsp;
+          GitHub: <a href="https://github.com/AmkaBene" target="_blank" rel="noopener noreferrer">github.com/AmkaBene</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Aminerdene Battsengel</p>
+    </footer>
+  </div>
+</body>
+</html>
